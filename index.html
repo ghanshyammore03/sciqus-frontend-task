@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SCIQUS responsive frontend assignment - responsive dashboard demo." />
+  <title>SCIQUS | Innovation Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Sciqus home">
+        <span class="brand-mark">S</span>
+        <span class="brand-copy"><strong>SCIQUS</strong><small>INNOVATION AT CORE</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-links">
+        <a class="nav-link active" href="#overview"><span class="nav-icon">◫</span> Overview</a>
+        <a class="nav-link" href="#discover"><span class="nav-icon">◇</span> Discover</a>
+        <a class="nav-link" href="#insights"><span class="nav-icon">▥</span> Insights</a>
+        <a class="nav-link" href="#activity"><span class="nav-icon">◷</span> Activity</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">✦</div>
+          <strong>Need a hand?</strong>
+          <p>Explore tips to get more from your workspace.</p>
+          <a href="#help">Visit help center <span>↗</span></a>
+        </div>
+        <div class="profile">
+          <div class="avatar">GM</div>
+          <div><strong>Guest Member</strong><small>Free workspace</small></div>
+          <button class="dots" id="profileDotsBtn" aria-label="Profile options" aria-expanded="false">•••</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+          <div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div>
+        </div>
+        <div class="topbar-right">
+          <span class="date-label" id="todayLabel">Thursday, December 11</span>
+          <button class="icon-button" id="notificationsBtn" aria-label="Notifications" aria-expanded="false">♧<i></i></button>
+          <button class="top-avatar top-avatar-button" id="topProfileBtn" aria-label="Open profile menu" aria-expanded="false">GM</button>
+        </div>
+      </header>
+
+      <main id="overview" class="content">
+        <section class="welcome-row">
+          <div>
+            <p class="eyebrow">YOUR CREATIVE SPACE</p>
+            <h1>Good afternoon, <span>Ghanshyam</span> <span class="wave">✦</span></h1>
+            <p class="subheading">Here’s what’s happening across your workspace today.</p>
+          </div>
+          <button class="primary-button" id="newProjectBtn"><span>＋</span> New project</button>
+        </section>
+
+        <section class="hero-card" id="discover" aria-label="Featured carousel">
+          <div class="hero-copy">
+            <span class="pill light-pill">FEATURED STORY · 01 / 03</span>
+            <h2>Ideas become<br>impact when we<br><em>build together.</em></h2>
+            <p>Explore the latest thinking, creative work and ideas shaping what comes next.</p>
+            <a class="hero-link" href="#insights">Explore the story <span>→</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orb orb-one"></div><div class="orb orb-two"></div>
+            <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+            <div class="art-core">S<span>+</span></div>
+            <div class="art-caption">THINK · CREATE · INSPIRE</div>
+          </div>
+          <div class="carousel-controls">
+            <button id="heroPrev" aria-label="Previous featured story">←</button>
+            <button id="heroNext" aria-label="Next featured story">→</button>
+          </div>
+        </section>
+
+        <section class="section-heading">
+          <div><p class="eyebrow">AT A GLANCE</p><h2>Your workspace</h2></div>
+          <button class="text-button" id="viewAllBtn">View activity <span>→</span></button>
+        </section>
+
+        <section class="stats-grid" aria-label="Workspace summary">
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon violet">◈</span><span class="trend">↗ 12.8%</span></div>
+            <p>Active projects</p><strong>08</strong><small>Compared to last month</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon peach">◎</span><span class="trend">↗ 8.4%</span></div>
+            <p>Tasks completed</p><strong>124</strong><small>Across all projects</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon mint">⌁</span><span class="neutral-tag">On track</span></div>
+            <p>Team productivity</p><strong>92%</strong><small>Great work this week</small>
+          </article>
+        </section>
+
+        <section class="lower-grid">
+          <article class="panel activity-panel" id="activity">
+            <div class="panel-heading"><div><p class="eyebrow">KEEP AN EYE ON IT</p><h3>Recent activity</h3></div><button class="more-button" id="activityOptionsBtn" aria-label="More activity options">•••</button></div>
+            <div class="activity-list">
+              <div class="activity-item"><div class="activity-symbol purple-bg">✧</div><div class="activity-text"><strong>Brand refresh concept</strong><p>New design files were added</p><small>12 minutes ago</small></div><span class="activity-status status-live">NEW</span></div>
+              <div class="activity-item"><div class="activity-symbol orange-bg">↗</div><div class="activity-text"><strong>Website experience</strong><p>Homepage review completed</p><small>Yesterday, 4:35 PM</small></div><span class="activity-status">DONE</span></div>
+              <div class="activity-item"><div class="activity-symbol green-bg">✓</div><div class="activity-text"><strong>Research sprint</strong><p>Insights summary shared with team</p><small>Yesterday, 11:20 AM</small></div><span class="activity-status">DONE</span></div>
+            </div>
+            <button class="panel-footer" id="loadActivityBtn">Load more activity <span>↓</span></button>
+          </article>
+
+          <article class="panel progress-panel" id="insights">
+            <div class="panel-heading"><div><p class="eyebrow">A LITTLE MOMENTUM</p><h3>Weekly progress</h3></div><span class="week-tag">THIS WEEK</span></div>
+            <div class="progress-summary"><strong id="progressValue">76%</strong><span>of your weekly goal</span></div>
+            <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+            <div class="progress-meta"><span>19 of 25 tasks completed</span><span>6 left</span></div>
+            <div class="mini-chart" aria-label="Weekly task activity chart">
+              <div class="chart-column"><i style="height:42%"></i><small>M</small></div>
+              <div class="chart-column"><i style="height:68%"></i><small>T</small></div>
+              <div class="chart-column"><i style="height:52%"></i><small>W</small></div>
+              <div class="chart-column"><i style="height:88%"></i><small>T</small></div>
+              <div class="chart-column"><i style="height:73%"></i><small>F</small></div>
+              <div class="chart-column"><i style="height:34%"></i><small>S</small></div>
+              <div class="chart-column"><i style="height:20%"></i><small>S</small></div>
+            </div>
+            <div class="goal-control"><label for="goalSlider">Adjust weekly goal <strong id="goalValue">25 tasks</strong></label><input id="goalSlider" type="range" min="10" max="40" value="25"></div>
+          </article>
+        </section>
+
+        <section class="bottom-grid">
+          <article class="quote-card">
+            <div class="quote-mark">“</div>
+            <p id="quoteText">Great things are done by a series of small things brought together.</p>
+            <div class="quote-bottom"><span>— Vincent van Gogh</span><button id="quoteNext" aria-label="Next inspiration quote">↻</button></div>
+          </article>
+          <article class="action-card">
+            <div><p class="eyebrow">READY FOR WHAT’S NEXT?</p><h3>Make room for<br><em>new possibilities.</em></h3><p>Choose an action and keep your momentum going.</p></div>
+            <div class="action-buttons"><button class="outline-button" id="learnBtn">Explore features</button><button class="dark-button" id="startBtn">Get started <span>→</span></button></div>
+          </article>
+        </section>
+
+        <footer class="footer"><span>© 2026 SCIQUS · Innovation at core</span><span>Made for curious minds <b>✦</b></span></footer>
+      </main>
+    </div>
+  </div>
+
+  <div class="dropdown-panel" id="notificationsPanel" hidden>
+    <div class="dropdown-head"><strong>Notifications</strong><button class="plain-close" data-close-dropdown aria-label="Close">×</button></div>
+    <div class="notification-entry unread"><span class="notification-dot"></span><div><strong>Welcome to SCIQUS</strong><p>Your workspace is ready to explore.</p><small>Just now</small></div></div>
+    <div class="notification-entry"><span class="notification-dot muted"></span><div><strong>Weekly progress</strong><p>You have completed 19 tasks this week.</p><small>Today</small></div></div>
+    <button class="dropdown-action" id="markReadBtn">Mark all as read</button>
+  </div>
+  <div class="dropdown-panel profile-panel" id="profilePanel" hidden>
+    <button class="profile-menu-item" id="openSettingsBtn">⚙ &nbsp; Account settings</button>
+    <button class="profile-menu-item" id="workspaceBtn">▣ &nbsp; Workspace details</button>
+    <button class="profile-menu-item" id="signOutBtn">↪ &nbsp; Sign out</button>
+  </div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+      <button class="dialog-close" id="dialogClose" aria-label="Close dialog">×</button>
+      <div id="dialogContent"></div>
+    </section>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
